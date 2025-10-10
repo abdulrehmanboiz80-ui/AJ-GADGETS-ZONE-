@@ -1,0 +1,112 @@
+/* (styles.css) Purple + Pink theme for AJ GADGET ZONE */
+:root{
+  --bg:#0f0712;
+  --pink:#ff6fcf;
+  --purple:#7a3cff;
+  --muted:#e9d8ff;
+  --card:#1b0f22;
+  --glass: rgba(255,255,255,0.04);
+  --radius:12px;
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background: linear-gradient(180deg, rgba(122,60,255,0.12), rgba(255,111,207,0.06)), var(--bg);
+  color:var(--muted);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.4;
+}
+
+/* container */
+.container{
+  width:95%;
+  max-width:1100px;
+  margin:0 auto;
+}
+
+/* header */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:30;
+  backdrop-filter: blur(6px);
+  border-bottom:1px solid rgba(255,255,255,0.03);
+  background: linear-gradient(90deg, rgba(122,60,255,0.12), rgba(255,111,207,0.08));
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 0;
+}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-badge{
+  width:48px;height:48px;border-radius:10px;
+  background:linear-gradient(135deg,var(--purple),var(--pink));
+  display:flex;align-items:center;justify-content:center;font-weight:700;color:white;
+  box-shadow:0 6px 22px rgba(122,60,255,0.14);
+}
+.logo-text h1{margin:0;font-size:16px;letter-spacing:0.4px}
+.logo-text p{margin:0;font-size:12px;color:rgba(233,216,255,0.9)}
+
+/* nav */
+.main-nav{display:flex;gap:14px;align-items:center}
+.main-nav a{color:var(--muted);text-decoration:none;font-weight:500;padding:8px 10px;border-radius:8px}
+.main-nav .btn{background:linear-gradient(90deg,var(--pink),var(--purple));color:white;padding:8px 12px;text-decoration:none;border-radius:10px;font-weight:600}
+
+/* hero */
+.hero{padding:44px 0}
+.hero-inner{display:flex;gap:24px;align-items:center;justify-content:space-between}
+.hero-text h2{font-size:28px;margin:0 0 8px;color:white}
+.hero-text p{margin:0 0 14px;color:rgba(233,216,255,0.95)}
+.cta{display:inline-block;background:linear-gradient(90deg,var(--purple),var(--pink));padding:12px 18px;border-radius:14px;color:white;text-decoration:none;font-weight:700;box-shadow:0 10px 30px rgba(122,60,255,0.12)}
+
+/* hero mock */
+.product-mock{width:220px;height:300px;border-radius:28px;background:linear-gradient(180deg,#220b34, #3b0c4f);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;box-shadow:0 30px 60px rgba(122,60,255,0.12)}
+.product-mock img.hero-image{width:180px;height:180px;object-fit:cover;border-radius:18px;}
+
+/* sections */
+.section{padding:34px 0}
+.section-title{font-size:20px;margin:0 0 18px;color:white}
+
+/* products grid */
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.product-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+.product-image{height:160px;border-radius:10px;background:linear-gradient(180deg, rgba(122,60,255,0.12), rgba(255,111,207,0.06));margin-bottom:12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+.product-image img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.product-image.watch{background:linear-gradient(135deg,#7a3cff,#ff6fcf);display:flex;align-items:center;justify-content:center}
+.product-image.watch2{background:linear-gradient(135deg,#6e2be8,#ff8fce)}
+.product-image.earbuds{background:linear-gradient(135deg,#8a4bff, #ff79b0)}
+.product-image.airpods{background:linear-gradient(135deg,#b07aff, #ffb0e0)}
+.product-image.mic{background:linear-gradient(135deg,#5e29b3, #ff6fa8)}
+.tag{position:absolute;top:12px;left:12px;background:rgba(0,0,0,0.2);padding:6px 8px;border-radius:8px;font-size:12px}
+
+/* product text */
+.product-card h4{margin:0 0 6px;color:white}
+.product-card .desc{margin:0 0 8px;color:rgba(233,216,255,0.85);font-size:14px}
+.price-row{display:flex;justify-content:space-between;align-items:center}
+.price{font-weight:700;color:white}
+.btn.small{padding:8px 10px;font-size:13px;border-radius:10px;}
+
+/* contact */
+.contact-inner{display:flex;gap:28px;align-items:flex-start;justify-content:space-between}
+.contact-form{background:var(--card);padding:18px;border-radius:12px;min-width:260px;flex:0 0 360px}
+.contact-form input, .contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--muted);margin-bottom:10px}
+.contact-list{list-style:none;padding:0;margin:8px 0 0}
+.contact-list li{margin-bottom:6px;color:rgba(233,216,255,0.9)}
+
+/* footer */
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:18px 0;margin-top:18px;background:linear-gradient(180deg, rgba(122,60,255,0.02), rgba(255,111,207,0.02))}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.socials a{color:var(--muted);text-decoration:none;margin-left:12px}
+
+/* responsive */
+@media (max-width:880px){
+  .hero-inner{flex-direction:column;align-items:flex-start}
+  .contact-inner{flex-direction:column}
+  .main-nav{display:none}
+  .logo-text h1{font-size:15px}
+}
